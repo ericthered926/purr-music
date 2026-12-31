@@ -30,11 +30,11 @@ Purr Music is an independent, unofficial app for [Music Assistant](https://www.m
 | [iPhone and iPad](guide.md#iphone-and-ipad) | iOS or iPadOS 26.1 or later |
 | [Mac](guide.md#mac) | macOS 26 or later |
 | [Apple TV](guide.md#apple-tv) | tvOS 26 or later |
-| [Apple Watch](guide.md#apple-watch) | watchOS 26 or later |
 | [Android phones and tablets](guide.md#android) | Android 7 or later |
 | [Wear OS watches](guide.md#wear-os) | Wear OS 3 or later |
 | [Linux computers](guide.md#linux) | A distribution that installs `.deb` or `.rpm` packages |
 | [In the car](guide.md#in-the-car) | CarPlay or Android Auto |
+| Apple Watch | Coming later |
 
 Purr is still being tested, so not every version is available to download yet.
 
@@ -45,7 +45,6 @@ Purr is still being tested, so not every version is available to download yet.
 </div>
 
 <div class="shots">
-<img class="watch" src="{{ '/images/apple-watch.webp' | relative_url }}" alt="Now Playing on an Apple Watch" width="416" height="496">
 <img class="watch round" src="{{ '/images/wear-os.webp' | relative_url }}" alt="Now Playing on a Wear OS watch" width="454" height="454">
 </div>
 

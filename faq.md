@@ -21,7 +21,7 @@ No. Purr is an independent app made by one person. Please send problems with Pur
 
 ### Which devices does it run on?
 
-iPhone, iPad, Mac, Apple TV, Apple Watch, Android phones and tablets, Wear OS watches and Linux. The [list](index.md#where-it-runs) has the versions you need. Purr is still being tested, so not every version is available to download yet.
+iPhone, iPad, Mac, Apple TV, Android phones and tablets, Wear OS watches and Linux. Apple Watch is coming later. The [list](index.md#where-it-runs) has the versions you need. Purr is still being tested, so not every version is available to download yet.
 
 ### Does it work with my speakers or my streaming service?
 
@@ -55,8 +55,7 @@ Purr has no ads, analytics or tracking, and there’s no Purr account. Your sign
 
 Open Purr on your phone, check that you’re signed in there, and keep the watch nearby.
 
-- **Apple Watch:** on the iPhone, go to Settings › Account and tap **Sync session to watch**.
-- **Wear OS:** on the watch, choose **Enter server manually** if it still waits for the phone.
+If a Wear OS watch still waits for the phone, choose **Enter server manually** on the watch.
 
 ### Purr says my server is too old
 

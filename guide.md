@@ -5,7 +5,7 @@ permalink: /guide/
 
 # Guide
 
-Most of this works the same everywhere. What’s special about a device is under its own heading: [iPhone and iPad](#iphone-and-ipad), [Mac](#mac), [Apple TV](#apple-tv), [Apple Watch](#apple-watch), [Android](#android), [Wear OS](#wear-os), [Linux](#linux) and [the car](#in-the-car).
+Most of this works the same everywhere. What’s special about a device is under its own heading: [iPhone and iPad](#iphone-and-ipad), [Mac](#mac), [Apple TV](#apple-tv), [Android](#android), [Wear OS](#wear-os), [Linux](#linux) and [the car](#in-the-car).
 
 ## What you need
 
@@ -21,7 +21,7 @@ Most of this works the same everywhere. What’s special about a device is under
 
 Type `http://` if your server doesn’t use HTTPS. Without it, Purr assumes `https://`.
 
-Watches sign in from your phone: see [Apple Watch](#apple-watch) and [Wear OS](#wear-os).
+Wear OS watches sign in from your phone: see [Wear OS](#wear-os).
 
 ## Choose where music plays
 
@@ -125,7 +125,7 @@ Your server is usually reachable only at home. To use Purr elsewhere, give it a 
 3. In Purr, while connected at home, go to Settings › Account and choose **Add secondary address**. On an iPhone, iPad or Mac it’s under **Connection**.
 4. Enter the Tailscale address with `http://` and the port, such as `http://100.101.102.103:8095`.
 
-Use the number, not the name ending in `.ts.net`: that name needs HTTPS. An Apple Watch can’t reach a Tailscale address by itself.
+Use the number, not the name ending in `.ts.net`: that name needs HTTPS.
 
 On an iPhone, iPad, Mac or Apple TV, cover art may be missing while you’re connected through a Tailscale address. Playing music still works.
 
@@ -179,13 +179,7 @@ The Apple TV is a speaker itself: open Purr, pick something, and it plays throug
 
 ## Apple Watch
 
-<div class="shots">
-<img class="watch" src="{{ '/images/apple-watch.webp' | relative_url }}" alt="Now Playing on an Apple Watch" width="416" height="496">
-</div>
-
-Sign in on your iPhone first, then open Purr on the watch. It signs in by itself. If it doesn’t, go to Settings › Account on the iPhone and tap **Sync session to watch**.
-
-Choose a speaker, change the queue, read lyrics or set a sleep timer from your wrist. Turn the Digital Crown to change the volume. A complication on the watch face shows what’s playing.
+Purr for Apple Watch is coming later. If you’re testing Purr on an iPhone, the watch app may already be there, but it can’t connect to your server yet.
 
 ## Android
 
