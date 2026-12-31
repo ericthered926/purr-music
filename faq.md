@@ -19,6 +19,10 @@ Yes. Purr does nothing without a server. Music Assistant is free, and its websit
 
 No. Purr is an independent app made by one person. Please send problems with Purr to me, not to them.
 
+### Which devices does it run on?
+
+iPhone, iPad, Mac, Apple TV, Apple Watch, Android phones and tablets, Wear OS watches and Linux. The [list](index.md#where-it-runs) has the versions you need. Purr is still being tested, so not every version is available to download yet.
+
 ### Does it work with my speakers or my streaming service?
 
 If it works in Music Assistant, you can use it from Purr. Music Assistant lists the [speakers](https://www.music-assistant.io/player-support/) and [music services](https://www.music-assistant.io/music-providers/) it supports.
@@ -35,10 +39,20 @@ Purr has no ads, analytics or tracking, and there’s no Purr account. Your sign
 
 ### Purr can’t find or reach my server
 
-1. Check that the iPhone is on the same network as the server.
-2. In the iPhone’s Settings, go to Privacy & Security › Local Network and turn on Purr.
+1. Check that your device is on the same network as the server.
+2. Check that Purr may use the local network:
+   - **iPhone and iPad:** Settings › Privacy & Security › Local Network
+   - **Mac:** System Settings › Privacy & Security › Local Network
+   - **Android 17 or later:** Settings › Apps › Purr › Permissions › Nearby devices
 3. Type the full address, with `http://` or `https://` and the port, such as `http://192.168.1.5:8095`.
-4. Open the same address in Safari. If it doesn’t load there either, the problem is the server or the network.
+4. Open the same address in a web browser. If it doesn’t load there either, the problem is the server or the network.
+
+### My watch doesn’t sign in
+
+Open Purr on your phone, check that you’re signed in there, and keep the watch nearby.
+
+- **Apple Watch:** on the iPhone, go to Settings › Account and tap **Sync session to watch**.
+- **Wear OS:** on the watch, choose **Enter server manually** if it still waits for the phone.
 
 ### Purr says my server is too old
 
