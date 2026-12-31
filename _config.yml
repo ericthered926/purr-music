@@ -1,0 +1,4 @@
+# GitHub Pages turns the .md files into pages when main is pushed.
+title: Purr Music
+exclude: [README.md]
+baseurl: /purr-music

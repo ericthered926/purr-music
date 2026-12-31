@@ -1,6 +1,13 @@
 # Purr Music
 
-The support page and privacy policy for Purr Music, an unofficial Music Assistant app.
+The support site for Purr Music, an unofficial Music Assistant app: https://ericthered926.github.io/purr-music/
 
-- `index.html`: support page
-- `privacy/index.html`: privacy policy. When it changes, change its effective date too.
+Each page is a Markdown file. Push to `main` and GitHub Pages rebuilds the site in a minute or so.
+
+- `index.md`: support page
+- `guide.md`: guide
+- `faq.md`: questions and answers
+- `privacy.md`: privacy policy. When it changes, change its effective date too.
+- `_layouts/default.html`: the frame and styles around every page
+
+The app and the App Store link to `/` and `/privacy/`, so keep those addresses.
