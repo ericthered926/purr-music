@@ -72,14 +72,68 @@ Jukebox fills the screen with your covers, so you can flip through artists, albu
 
 Purr remembers where you stopped. To see unfinished ones on Home, turn on Continue listening in Settings › Home & library › Home screen. In Now Playing you can change the speed and jump between chapters. Choose how far the skip buttons jump in Settings › Player & speakers.
 
+## Make it yours
+
+Most of this is in Settings on phones, tablets and computers. The Apple TV and the watches have a shorter list.
+
+### Themes and looks
+
+<div class="shots">
+<img class="phone" src="{{ '/images/theme-nord.webp' | relative_url }}" alt="Home in the Nord theme" width="540" height="1174">
+<img class="phone" src="{{ '/images/theme-synthwave.webp' | relative_url }}" alt="Home in the Synthwave ’84 theme" width="540" height="1174">
+<img class="phone" src="{{ '/images/theme-gruvbox-light.webp' | relative_url }}" alt="Home in the Gruvbox Light theme" width="540" height="1174">
+</div>
+
+In Settings › Appearance:
+
+- **Theme:** follow your device’s light or dark setting, or pick one of about 50 themes, such as Nord, Dracula, Catppuccin, Gruvbox or Solarized. You can also import a VS Code color theme and change its colors.
+- **Album-art theming** tints Now Playing with the colors of the cover.
+- **Tile size** makes covers bigger or smaller. In a grid you can also pinch.
+- **Show provider icons** marks each cover with the service it comes from.
+
+Jukebox has its own page, where you choose its background and whether the covers have a reflection.
+
+### Gestures
+
+<div class="shots">
+<img class="phone" src="{{ '/images/iphone-gestures.webp' | relative_url }}" alt="The Gestures settings on an iPhone" width="540" height="1174">
+</div>
+
+In Settings › Gestures:
+
+- **Swipe right** and **Swipe left on tracks** can each play next, add to the queue, play now, like, dislike, add to a playlist, go to the artist or album, show credits or start a radio. Or turn them off.
+- **Swipe to change track** lets you swipe the small player or the cover sideways for the next or previous track.
+- **Tap cover** and **Double-tap cover** choose what the cover in Now Playing opens: Jukebox, the album or the artist.
+- **Swipe between library tabs** moves between Artists, Albums and the rest. It’s only on phones and tablets.
+
+### Home, library and playback
+
+- **Home & library:** which tab Purr opens to, which rows Home shows and in what order, and which tabs the library has. You can also hide everything that isn’t in your library.
+- **Player & speakers:** which speaker Purr starts with, how far the skip buttons jump, and whether other apps can play on this device.
+- **Streaming:** the sound quality Music Assistant sends to this device.
+
 ## Away from home
 
-Purr can use a second address when the first one doesn’t answer.
+Your server is usually reachable only at home. To use Purr elsewhere, give it a second address, which it uses when the first one doesn’t answer.
 
-1. Set up a way to reach your server from outside, such as a VPN or your own web address with HTTPS.
-2. In Purr, go to Settings › Account and choose **Add secondary address**. On an iPhone, iPad or Mac it’s under **Connection**.
+### The easy way: Tailscale
 
-Purr checks that both addresses reach the same server before it saves the second one. It tries your home address first each time it connects.
+[Tailscale](https://tailscale.com/) connects your devices privately, so you don’t open your server to the internet.
+
+1. [Install Tailscale](https://tailscale.com/download) on the computer that runs Music Assistant and on your phone, tablet or laptop. Sign in to the same account on both.
+2. In Tailscale, find that computer’s address. It starts with `100.`
+3. In Purr, while connected at home, go to Settings › Account and choose **Add secondary address**. On an iPhone, iPad or Mac it’s under **Connection**.
+4. Enter the Tailscale address with `http://` and the port, such as `http://100.101.102.103:8095`.
+
+Use the number, not the name ending in `.ts.net`: that name needs HTTPS. An Apple Watch can’t reach a Tailscale address by itself.
+
+On an iPhone, iPad, Mac or Apple TV, cover art may be missing while you’re connected through a Tailscale address. Playing music still works.
+
+### Your own web address
+
+If your server already has a web address with HTTPS, add that as the secondary address instead.
+
+Either way, Purr checks that both addresses reach the same server before it saves the second one. It tries your home address first each time it connects.
 
 ## iPhone and iPad
 
@@ -99,6 +153,11 @@ Stopping at the end of a chapter needs Music Assistant 2.11 or later.
 
 ## Mac
 
+<div class="shots">
+<img class="wide" src="{{ '/images/mac-home.webp' | relative_url }}" alt="Home on a Mac" width="1240" height="800">
+<img class="wide" src="{{ '/images/mac-now-playing.webp' | relative_url }}" alt="Now Playing on a Mac, with the queue beside it" width="1240" height="800">
+</div>
+
 Purr for Mac is a Mac app of its own, not the iPad one. It has the same library, speakers, Jukebox and lyrics.
 
 - Add a Purr widget to the desktop or Notification Center.
@@ -107,11 +166,16 @@ Purr for Mac is a Mac app of its own, not the iPad one. It has the same library,
 
 ## Apple TV
 
+<div class="shots">
+<img class="wide" src="{{ '/images/apple-tv-home.webp' | relative_url }}" alt="Home on an Apple TV" width="1280" height="720">
+<img class="wide" src="{{ '/images/apple-tv-now-playing.webp' | relative_url }}" alt="Now Playing on an Apple TV" width="1280" height="720">
+</div>
+
 The Apple TV is a speaker itself: open Purr, pick something, and it plays through your TV or receiver. You can choose another speaker instead.
 
 - Starting something opens Now Playing on the full screen.
 - Play/Pause on the Siri Remote works anywhere in Purr.
-- Jukebox has its own tab at the top.
+- Jukebox has its own place in the sidebar.
 
 ## Apple Watch
 

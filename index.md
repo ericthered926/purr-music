@@ -19,6 +19,8 @@ Purr Music is an independent, unofficial app for [Music Assistant](https://www.m
 - **Holds your whole library.** Music, playlists, podcasts, audiobooks and radio, from every source connected to your server.
 - **Shows the queue and lyrics** next to what’s playing, with a sleep timer and playback speed.
 - **Has a Jukebox**, which fills the screen with your covers to flip through.
+- **Looks and works your way.** About 50 themes, and you choose what [swipes and taps](guide.md#make-it-yours) do.
+- **Works away from home**, for example [with Tailscale](guide.md#away-from-home).
 - **Keeps to itself.** No ads, no tracking and no Purr account.
 
 ## Where it runs
@@ -37,6 +39,8 @@ Purr Music is an independent, unofficial app for [Music Assistant](https://www.m
 Purr is still being tested, so not every version is available to download yet.
 
 <div class="shots">
+<img class="wide" src="{{ '/images/mac-home.webp' | relative_url }}" alt="Home on a Mac" width="1240" height="800">
+<img class="wide" src="{{ '/images/apple-tv-now-playing.webp' | relative_url }}" alt="Now Playing on an Apple TV" width="1280" height="720">
 <img class="wide" src="{{ '/images/linux-home.webp' | relative_url }}" alt="Home on a Linux computer" width="1180" height="760">
 </div>
 

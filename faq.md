@@ -27,6 +27,10 @@ iPhone, iPad, Mac, Apple TV, Apple Watch, Android phones and tablets, Wear OS wa
 
 If it works in Music Assistant, you can use it from Purr. Music Assistant lists the [speakers](https://www.music-assistant.io/player-support/) and [music services](https://www.music-assistant.io/music-providers/) it supports.
 
+### Can I use it away from home?
+
+Yes. The guide shows [how to set it up with Tailscale](guide.md#away-from-home), or with your own web address.
+
 ### Can I download music to listen offline?
 
 No. Purr needs to reach your server to play.
